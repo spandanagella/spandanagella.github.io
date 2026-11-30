@@ -10,9 +10,10 @@ classes: [wide, home-page]
 
 <h1 class="page-title">Service</h1>
 
-## Teaching
+## Mentoring
 
 - **Adjunct Professor**, School of Computer Science, McGill University — Jan 2026 – Present
+- **Associate Industry Member**, Mila — Oct 2026 – Present
 
 ---
 
@@ -66,4 +67,4 @@ TACL, ACL, NAACL, EMNLP, ARR, ICML, ICLR, NeurIPS, IJCAI, COLING, EACL, IWSLT, *
 
 I have mentored and collaborated with more than 20 students, several of whom are now working at Amazon AGI, Microsoft AI, Google DeepMind, and Salesforce Research.
 
-**Career Support:** Several junior research engineers and scientists (ServiceNow AI Research, CoreLLM-ServiceNow, Amazon AI), Deep Learning INDABA, high school/young university students (AI for Good Lab, Mila Quebec), WiML mentor.
+**Career Support:** Several junior research engineers and scientists (ServiceNow AI Research, CoreAI-ServiceNow, Amazon AI), Deep Learning INDABA, high school/young university students (AI for Good Lab, Mila Quebec), WiML mentor.
