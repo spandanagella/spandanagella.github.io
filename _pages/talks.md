@@ -18,12 +18,15 @@ classes: [wide, home-page]
 **Panel**  
 STEM Women Congress 2026
 
+**Tutorial: Multimodal Large Language Models for Human-AI Interaction: Foundations, Agents, and Inclusive Applications**  
+EACL 2026 [[slides]](https://drive.google.com/file/d/14M9BitUWukBwnURgihzxG9zUYSAfWEnN/view?usp=sharing)
+
 ---
 
 ## 2025
 
 **Towards Safe and Robust Multimodal Models for Complex Real World Tasks**  
-McGill University
+McGill University [[slides]](https://drive.google.com/file/d/1wHYq_2R5tuVcMyf3owmRWXXtaJWQFUq0/view?usp=sharing)
 
 **Panel**  
 WiML Workshop, COLM 2025
