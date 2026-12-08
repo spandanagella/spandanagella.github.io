@@ -11,14 +11,14 @@ classes: [wide, home-page]
 
 <header class="home-header">
   <h1><b>Spandana</b> Gella</h1>
-  <p class="subtitle">Research Lead, <a href="https://www.servicenow.com/research/">ServiceNow AI Research</a></p>
+  <p class="subtitle">Principal Research Scientist, <a href="https://www.servicenow.com/research/">ServiceNow AI Research</a></p>
 </header>
 
 <article class="home-profile">
   <div class="profile">
     <img src="/assets/images/profile.jpg" alt="Spandana Gella">
   </div>
-    <p class="bio">I am a <strong>Research Lead</strong> for Safety and Security of Agents at <a href="https://www.servicenow.com/research/">ServiceNow AI Research</a>, an <strong>Adjunct Professor</strong> at the School of Computer Science, <a href="https://www.mcgill.ca/">McGill University</a>, and an <strong>Associate Industry Member</strong> at <a href="https://mila.quebec/en/">Mila</a>. My research focuses on building robust and safe AI agents: agentic harnesses, defenses against adversarial and unsafe behavior, reliable agent evaluation, and multi-agent security and privacy.</p>
+    <p class="bio">I am a <strong>Principal Research Scientist</strong> working on Safety and Security of Agents at <a href="https://www.servicenow.com/research/">ServiceNow AI Research</a>, an <strong>Adjunct Professor</strong> at the School of Computer Science, <a href="https://www.mcgill.ca/">McGill University</a>, and an <strong>Associate Industry Member</strong> at <a href="https://mila.quebec/en/">Mila</a>. My research focuses on building robust and safe AI agents: agentic harnesses, defenses against adversarial and unsafe behavior, reliable agent evaluation, and multi-agent security and privacy.</p>
     <p class="bio">In the past, I worked on:</p>
     <ul class="past-work">
       <li><strong>Agent Safety &amp; Security</strong>: evaluating and defending agents against unsafe behavior, prompt injection, and privacy leakage. Check out <a href="https://arxiv.org/abs/2503.04957">SafeArena</a> (ICML 2025), <a href="https://privacyalign.github.io/">PrivacyAlign</a>, <a href="https://arxiv.org/pdf/2605.30727">MosaicLeaks</a> (EACL 2027), and <a href="https://huggingface.co/datasets/ServiceNow/PiSAs">PiSAs</a>.</li>

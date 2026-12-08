@@ -28,6 +28,9 @@ EACL 2026 [[slides]](https://drive.google.com/file/d/14M9BitUWukBwnURgihzxG9zUYS
 **Towards Safe and Robust Multimodal Models for Complex Real World Tasks**  
 McGill University [[slides]](https://drive.google.com/file/d/1wHYq_2R5tuVcMyf3owmRWXXtaJWQFUq0/view?usp=sharing)
 
+**BigCharts-R1: Enhanced Chart Reasoning**  
+NowAI 2025
+
 **Panel**  
 WiML Workshop, COLM 2025
 
