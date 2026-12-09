@@ -38,7 +38,7 @@ NowAI 2025
 AI Research Bites, ServiceNow, 2025 [[video]](https://www.youtube.com/watch?v=vN_KsGTzh4E&t=362s)
 
 **Panel**  
-WiML Workshop, COLM 2025
+[WiML Workshop, COLM 2025](https://www.wiml.org/events/wiml-social-%40-colm-2025)
 
 ---
 
@@ -59,4 +59,4 @@ Microsoft Research, Borealis RBC, McLing Colloquium
 ## 2019
 
 **Learning from Language, Image and Videos**  
-Apple Research, Google DeepMind, Amazon AI, FAIR (Meta)
+Apple Research, Google DeepMind, Amazon AI, FAIR (Meta), Clarifai
