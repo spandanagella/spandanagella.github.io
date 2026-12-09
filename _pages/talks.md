@@ -15,6 +15,9 @@ classes: [wide, home-page]
 **Panel**  
 [Mila’s Community of Practice: Agentic AI](https://mila.quebec/en/event/milas-community-of-practice-agentic-ai), Nov 2026
 
+**Are Online Skill and Memory Modules Always Worth Their Tokens?**  
+AI Research Bites, ServiceNow, Nov 2026 [[video]](https://www.youtube.com/watch?v=G0zSeBk6UNY)
+
 **Panel**  
 STEM Women Congress 2026
 
@@ -30,6 +33,9 @@ McGill University [[slides]](https://drive.google.com/file/d/1wHYq_2R5tuVcMyf3ow
 
 **BigCharts-R1: Enhanced Chart Reasoning**  
 NowAI 2025
+
+**BigCharts-R1: Enhanced Chart Reasoning with Visual Reinforcement Learning**  
+AI Research Bites, ServiceNow, 2025 [[video]](https://www.youtube.com/watch?v=vN_KsGTzh4E&t=362s)
 
 **Panel**  
 WiML Workshop, COLM 2025
